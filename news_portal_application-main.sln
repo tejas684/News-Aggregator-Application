@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "news_portal_application-main", "news_portal_application-main", "{07E6A002-E12F-64AA-5750-93C50E1A6416}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewsPortal.API", "news_portal_application-main\backend\NewsPortal.API.csproj", "{6BD51018-DA6F-F033-6828-ABF766B9F3E3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BD51018-DA6F-F033-6828-ABF766B9F3E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BD51018-DA6F-F033-6828-ABF766B9F3E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BD51018-DA6F-F033-6828-ABF766B9F3E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BD51018-DA6F-F033-6828-ABF766B9F3E3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6BD51018-DA6F-F033-6828-ABF766B9F3E3} = {07E6A002-E12F-64AA-5750-93C50E1A6416}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB14D7A0-61E3-41EA-A5FA-496FC39A6210}
+	EndGlobalSection
+EndGlobal
